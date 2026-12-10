@@ -16,13 +16,13 @@ Even so, I spend a chunk of time on video games :)
 #### Places I love to manifest myself at:
 
 * TCS
-* Cool & Creative Tech
+* Tech
 * Geometry & Topology
 * Programming (& Coding)
 * Robotics
-* Music
+* Very Specific Music
 * Video Games
-* Having Fun!
+* Twilight Shenanigans!
 
 #### More about me:
 
